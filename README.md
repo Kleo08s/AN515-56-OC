@@ -25,11 +25,14 @@ This table shows what part of the system works or not. If you made a part workin
 | Part | Status | Note |
 | --------------- | --------------- | --------------- |
 | Audio | Working | - |
-| Bluetooth | Partially working | AWDL doesn't work, the rest works. |
+| Bluetooth | Partially working | - |
 | Display | Working | Currently putting the system in rest mode after waking up doesn't turn the display on again, but the system will. |
 | Graphics | Working | NVIDIA GPU is disabled since untested. |
 | USB | Working | - |
 | WiFi | Working | - |
+
+> [!WARNING]
+> **AWDL** (Apple Wireless Direct Link) does not work, meaning that all the services that depends on it doesn't work. Examples are: AirDrop, Apple Watch Unlock, Sidecar, Universal Clipboard, Handoff, AirPlay, Continuity Camera and Multipeer Connectivity don't work.
 
 *Other parts that are not specified on the table are probably working.*
 
