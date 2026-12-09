@@ -32,7 +32,7 @@ This table shows what part of the system works or not. If you made a part workin
 | WiFi | Working | - |
 
 > [!WARNING]
-> **AWDL** (Apple Wireless Direct Link) does not work, meaning that all the services that depends on it doesn't work. Examples are: AirDrop, Apple Watch Unlock, Sidecar, Universal Clipboard, Handoff, AirPlay, Continuity Camera and Multipeer Connectivity don't work.
+> **AWDL** (Apple Wireless Direct Link) is an experimental feature, meaning that most of the time all the services that depend on it don't work: AirDrop, Apple Watch Unlock, Sidecar, Universal Clipboard, Handoff, AirPlay, Continuity Camera and Multipeer Connectivity.
 
 *Other parts that are not specified on the table are probably working.*
 
