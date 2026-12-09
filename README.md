@@ -38,7 +38,11 @@ This table shows what part of the system works or not. If you made a part workin
 
 ## How to use
 
-Simply download this repo's code, create a folder named "OC" and put all the files here, removing the `.git` and `README.md` files.
+1. Download this repo's code, create a folder named "OC" and put all the files here, removing the `.git` and `README.md` files.
+2. Format a USB drive with at least 8GB on **Fat32**, then place the "OC" folder on root.
+3. Download [MacOS 26 recovery](https://github.com/acidanthera/OpenCorePkg/tree/master/Utilities/macrecovery) and place it at root.
+4. Boot the PC to USB and start MacOS installation.
+5. When installation and done, download [WhateverXe Graphics](https://github.com/b00t0x/WhateverXe-Graphics) and reboot the PC.
 
 ## Disclaimer
 
